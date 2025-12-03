@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "933645651880",
+    "project_id": "artisanstock-21dc6",
+    "storage_bucket": "artisanstock-21dc6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:933645651880:android:735d9085799edab665979d",
+        "android_client_info": {
+          "package_name": "stockapp.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB9J7r4GEokO_dcSOAcGZbbIF3qPBr2x4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

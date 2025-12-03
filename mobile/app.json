@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Stock Manager",
+    "slug": "stock-manager-app",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#121212"
+    },
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "android": {
+      "package": "com.stockmanager.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#121212"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.stockmanager.app",
+      "supportsTablet": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7a565a6e-b898-447e-8a9e-2e87f53ff0ea"
+      }
+    },
+    "owner": "k4krishna"
+  }
+}

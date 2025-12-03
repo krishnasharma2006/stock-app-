@@ -1,0 +1,134 @@
+body { 
+  font-family: Arial, Helvetica, sans-serif; 
+  margin: 0; 
+  padding: 0; 
+  -webkit-text-size-adjust: 100%;
+}
+.app { padding: 24px; }
+header { margin-bottom: 16px }
+h1 { margin: 0 0 8px 0 }
+
+/* Mobile Responsive Styles */
+@media (max-width: 600px) {
+  .app {
+    padding: 8px;
+  }
+  
+  /* Fix MUI Container padding on mobile */
+  .MuiContainer-root {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+  
+  /* Make tables scrollable horizontally on mobile */
+  .MuiTableContainer-root,
+  .MuiTable-root {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Smaller table cells on mobile */
+  .MuiTableCell-root {
+    padding: 8px 6px !important;
+    font-size: 0.8rem !important;
+  }
+  
+  .MuiTableCell-head {
+    font-size: 0.75rem !important;
+    white-space: nowrap;
+  }
+  
+  /* Smaller typography on mobile */
+  .MuiTypography-h3 {
+    font-size: 1.5rem !important;
+  }
+  
+  .MuiTypography-h4 {
+    font-size: 1.25rem !important;
+  }
+  
+  .MuiTypography-h5 {
+    font-size: 1.1rem !important;
+  }
+  
+  .MuiTypography-h6 {
+    font-size: 1rem !important;
+  }
+  
+  /* Fix Card padding on mobile */
+  .MuiCardContent-root {
+    padding: 12px !important;
+  }
+  
+  /* Smaller buttons on mobile */
+  .MuiButton-root {
+    font-size: 0.8rem !important;
+    padding: 6px 12px !important;
+  }
+  
+  /* Fix Chip sizes */
+  .MuiChip-root {
+    font-size: 0.7rem !important;
+    height: 24px !important;
+  }
+  
+  /* TextField adjustments */
+  .MuiTextField-root {
+    margin-bottom: 8px;
+  }
+  
+  .MuiInputBase-input {
+    font-size: 0.9rem !important;
+  }
+  
+  /* Ensure TextField inputs remain visible when focused */
+  .MuiOutlinedInput-root {
+    background-color: white;
+  }
+  
+  /* Grid spacing adjustments */
+  .MuiGrid-container {
+    margin: 0 !important;
+    width: 100% !important;
+  }
+  
+  .MuiGrid-item {
+    padding: 8px !important;
+  }
+  
+  /* Alert adjustments */
+  .MuiAlert-root {
+    padding: 8px 12px !important;
+  }
+  
+  .MuiAlert-message {
+    font-size: 0.85rem !important;
+  }
+  
+  /* Form control adjustments */
+  .MuiFormControl-root {
+    min-width: unset !important;
+  }
+  
+  /* Box flex wrap for mobile */
+  .MuiBox-root[style*="display: flex"] {
+    flex-wrap: wrap;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 400px) {
+  .MuiTypography-h3 {
+    font-size: 1.3rem !important;
+  }
+  
+  .MuiTypography-h4 {
+    font-size: 1.1rem !important;
+  }
+  
+  .MuiTableCell-root {
+    padding: 6px 4px !important;
+    font-size: 0.75rem !important;
+  }
+}
