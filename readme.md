@@ -1,4 +1,4 @@
-# [YOUR_APP_NAME] - Smart Inventory & Kitchen Manager (Firebase Edition)
+# samagiri - Smart Inventory & Kitchen Manager (Firebase Edition)
 
 > A comprehensive inventory management solution built on Firebase, designed for retail stores and optimized for cloud kitchens, restaurants, and multi-location food businesses.
 
